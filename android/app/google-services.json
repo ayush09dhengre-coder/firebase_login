@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "286062624971",
+    "project_id": "mark20-81806",
+    "storage_bucket": "mark20-81806.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:286062624971:android:718645c2efafc601359b4e",
+        "android_client_info": {
+          "package_name": "com.example.mark20"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRdRmgsG2ZvO8_MjS9vJKj9MuNlKQyRpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
